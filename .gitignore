@@ -1,0 +1,5 @@
+node_modules/
+coffee-rating.db
+server.smoke.stdout.log
+server.smoke.stderr.log
+.DS_Store
